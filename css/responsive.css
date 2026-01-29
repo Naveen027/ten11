@@ -1,0 +1,203 @@
+@media (max-width: 768px) {
+
+    /* SHOW HAMBURGER */
+    .hamburger {
+        display: flex;
+    }
+
+    /* HIDE DESKTOP MENU */
+    .navbar nav {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        height: 100vh;
+        background: #000;
+        flex-direction: column;
+        padding: 100px 25px;
+        gap: 20px;
+        transition: right 0.4s ease;
+        z-index: 1500;
+    }
+
+    /* WHEN ACTIVE */
+    .navbar nav.active {
+        right: 0;
+    }
+
+    /* -------- GLOBAL FIX -------- */
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    * {
+        max-width: 100%;
+    }
+
+    /* -------- NAVBAR -------- */
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .logo img {
+        height: 60px;
+    }
+
+    /* hide desktop menu */
+    .navbar nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        height: 100vh;
+        background: #000;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 100px 25px;
+        gap: 20px;
+        transition: right 0.4s ease;
+        z-index: 1500;
+    }
+
+    .navbar nav.active {
+        right: 0;
+    }
+
+    .navbar nav a {
+        margin: 0;
+        font-size: 18px;
+    }
+
+    /* hamburger visible */
+    .hamburger {
+        display: flex;
+    }
+
+    /* -------- HERO -------- */
+    .hero h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    /* -------- ABOUT -------- */
+    .about-section {
+        padding: 80px 20px;
+    }
+
+    .about-section h2 {
+        font-size: 32px;
+    }
+
+    .about-section p {
+        font-size: 15px;
+    }
+
+    /* -------- ELEVATED SECTION -------- */
+    .elevated-section {
+        padding: 80px 20px;
+    }
+
+    .elevated-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .elevated-card img {
+        height: 260px;
+    }
+
+    /* -------- MENU SECTION -------- */
+    .menu-section {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-content {
+        padding: 50px 20px;
+    }
+
+    .drink-list {
+        grid-template-columns: 1fr;
+    }
+
+    /* -------- GALLERY -------- */
+    .gallery-section {
+        padding: 60px 20px;
+    }
+
+    .gallery-item {
+        height: 220px;
+    }
+
+    /* -------- CONTACT -------- */
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-map {
+        width: 100%;
+        height: 300px;
+    }
+    .contact-section {
+    padding: 20px 20px;
+}
+
+    /* -------- FOOTER -------- */
+    /* GLOBAL SAFETY */
+    footer,
+    .footer-section,
+    .footer-container {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* FOOTER LAYOUT FIX */
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    /* PREVENT CHILD OVERFLOW */
+    .footer-container>div {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* SOCIAL ICONS FIX */
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .social-icons a {
+        margin: 0;
+    }
+
+    .social-icons a img {
+        width: 32px;
+        height: 32px;
+    }
+
+    /* FOOTER TEXT */
+    .footer-about p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .footer-copy {
+        padding: 0 10px;
+        font-size: 13px;
+    }
+
+}
